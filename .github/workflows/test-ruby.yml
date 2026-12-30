@@ -70,8 +70,7 @@ jobs:
 
   test:
     name: test (.ruby-version)
-    # StarSling trial
-    runs-on: ubuntu-26.04
+    runs-on: starsling-ubuntu-26.04
     timeout-minutes: 60
 
     needs:
